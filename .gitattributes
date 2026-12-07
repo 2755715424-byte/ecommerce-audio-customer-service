@@ -1,0 +1,7 @@
+# 统一换行，避免 Windows/Linux 协作时整文件改动
+* text=auto
+*.ps1 text eol=crlf
+*.sh text eol=lf
+*.png binary
+*.jpg binary
+*.svg text

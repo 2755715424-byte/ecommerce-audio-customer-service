@@ -1,0 +1,63 @@
+{
+  "order": {
+    "label": "订单查询", "action": "order",
+    "keywords": ["查订单", "订单查询", "查询订单", "订单状态"],
+    "required": ["orderNo"],
+    "prompts": {"orderNo": "请提供要查询的订单号，也可以发送订单对象。"}
+  },
+  "payment": {
+    "label": "支付记录查询", "action": "payment",
+    "keywords": ["支付", "付款", "扣款", "支付流水", "充值记录"],
+    "required": []
+  },
+  "refund_query": {
+    "label": "退款进度查询", "action": "refund_query",
+    "keywords": ["退款进度", "退款状态", "退款记录", "退款结果", "退款单号"],
+    "required": []
+  },
+  "playback": {
+    "label": "播放记录查询", "action": "playback",
+    "keywords": ["播放记录", "收听记录", "听到哪", "听到哪里", "听到哪一章", "听了什么", "播放进度", "收听进度", "听到第"],
+    "required": [], "oneOf": ["bookName", "timeRange"],
+    "prompts": {"bookName": "请提供书名或时间范围，例如《三体》、昨天、最近七天。", "timeRange": "请提供查询范围：今天、昨天、最近七天或最近。"}
+  },
+  "refund": {
+    "label": "退款申请", "action": "refund", "write": true,
+    "keywords": ["退款", "退钱"],
+    "required": ["orderNo", "refundReason", "refundType"],
+    "prompts": {
+      "orderNo": "请提供要退款的订单号。",
+      "refundReason": "请说明退款原因。",
+      "refundType": "请选择退款类型：全额退款，或部分退款。",
+      "orderItemId": "部分退款请提供订单明细 ID（orderItemId）。可先查询订单详情。",
+      "refundAmount": "请输入部分退款金额，例如：退款金额 5.00。"
+    }
+  },
+  "ticket": {
+    "label": "工单提交", "action": "ticket", "write": true,
+    "keywords": ["工单", "投诉", "播放不了", "无法播放", "播放异常", "账号问题"],
+    "required": ["ticketType", "orderNo", "issueDescription"],
+    "prompts": {
+      "ticketType": "请选择工单类型：播放异常、投诉、退款、账号问题。",
+      "orderNo": "请提供关联订单号；没有订单请回复“无订单”。",
+      "issueDescription": "请详细描述问题，以便客服跟进。"
+    }
+  },
+  "content": {
+    "label": "内容咨询", "action": "content",
+    "keywords": ["有声书", "小说", "广播剧", "儿童故事", "睡前故事", "童话故事", "课程", "播客", "节目", "多少集", "多少章", "主播", "作者", "推荐", "讲师", "主持人", "配音", "演员", "适合人群", "更新时间", "时长", "评分", "简介"],
+    "required": []
+  },
+  "membership": {
+    "label": "会员咨询", "action": "membership",
+    "keywords": ["会员", "vip", "VIP"], "required": []
+  },
+  "faq": {
+    "label": "FAQ 规则问答", "action": "faq",
+    "keywords": ["会员权益", "会员规则", "退款规则", "退款政策", "下载", "缓存", "离线", "版权", "授权", "转载", "收费标准"], "required": []
+  },
+  "knowledge": {
+    "label": "知识库咨询", "action": "knowledge",
+    "keywords": ["平台规则", "使用指南", "常见问题", "帮助", "怎么用", "如何", "规则", "指南"], "required": []
+  }
+}

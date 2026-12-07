@@ -1,0 +1,36 @@
+# ===== 环境变量与密钥（真实值绝不入库，只提交模板）=====
+.env
+.env.*
+!.env.example
+
+# ===== Python =====
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ===== Node / 前端构建 =====
+node_modules/
+dist/
+.vite/
+*.local
+
+# ===== 本地运行与备份 =====
+.runtime/
+.baseline/
+
+# ===== 日志与临时文件 =====
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# ===== IDE =====
+.idea/
+.vscode/
